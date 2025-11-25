@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main-box{
+    width: 400px;
+    height: 350px;
+    border: 2px solid rgb(257, 145, 203);
+    margin: 50px auto;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.40);
+    position: relative;
+  background-color: blanchedalmond
+
+}
+
+.A1{
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.40);
+    background-color: gray;
+}
+
+.A2{
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.40);
+    background-color: rgb(25, 112, 21);
+    left: 50%;
+    transform: translate(-50%);
+}
+
+.A3{
+    width: 100px;
+    height: 100px;
+    position: absolute;
+     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.40);
+    background-color: rgb(134, 203, 11);
+    right: 0;
+}
+
+.A4{
+    width: 100px;
+    height: 100px;
+    position: absolute;
+     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.40);
+    background-color: rgb(20, 155, 144);
+    top: 50%;
+    transform: translate(0,-50%);
+}
+
+.A5{
+    width: 100px;
+    height: 100px;
+    position: absolute;
+     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.40);
+    background-color: rgb(18, 100, 189);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+.A6{
+    width: 100px;
+    height: 100px;
+    position: absolute;
+     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.40);
+    background-color: rgb(100, 64, 58);
+    top: 50%;
+    right: 0;
+    transform: translate(0,-50%);
+}
+
+.A7{
+    width: 100px;
+    height: 100px;
+    position: absolute;
+     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.40);
+    background-color: rgb(211, 185, 166);
+    bottom: 0;
+    left: 0;
+}
+
+.A8{
+    width: 100px;
+    height: 100px;
+    position: absolute;
+     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.40);
+    background-color: rgb(113, 115, 2);
+    bottom: 0;
+    left: 50%;
+    transform: translate(-50%,0);
+}
+
+.A9{
+    width: 100px;
+    height: 100px;
+    position: absolute;
+     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.40);
+    background-color: rgb(109, 92, 11);
+    bottom: 0;
+    right: 0;
+}
